@@ -1,0 +1,4 @@
+* text=auto
+*.md text eol=lf
+# Preserve the original ExtendScript bytes in clones and release checks.
+*.jsx -text
