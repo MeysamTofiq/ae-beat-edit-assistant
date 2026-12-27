@@ -12,6 +12,16 @@ A Persian-language ExtendScript / ScriptUI panel for **Adobe After Effects**. It
 
 [اسکریپت اصلی | Script](BeatMarkerCompSplitter.jsx) · [نسخه‌های انتشار | Releases](https://github.com/MeysamTofiq/ae-beat-edit-assistant/releases) · [English guide](#english-guide)
 
+## نمای برنامه | Interface preview
+
+<p align="center">
+  <img src="docs/screenshots/preview.png" width="420" alt="پیش‌نمایش پنل مارکرگذاری و ساخت کامپوزیشن در افتر افکت | Beat marker and composition controls">
+</p>
+
+کنترل‌های ScriptUI از روی کد پنل با مقادیر پیش‌فرض در یک نمایشگر محلی ترسیم شده‌اند. ظاهر پنل در After Effects ممکن است متفاوت باشد.
+
+Preview rendered from the ScriptUI controls with their default values, outside After Effects. The native panel may look different.
+
 ## معرفی فارسی
 
 این ابزار برای سریع‌تر کردن چیدمان اولیه تدوین روی موزیک ساخته شده است: صدای لایه انتخاب‌شده را تحلیل می‌کند، روی ضربه‌های تشخیص‌داده‌شده مارکر می‌گذارد، فاصله بین مارکرها را به کامپوزیشن‌های جدا تبدیل می‌کند و رسانه‌های واردشده را داخل آن‌ها قرار می‌دهد. انتخاب نهایی برش‌ها و بازبینی تدوین با تدوینگر است.
